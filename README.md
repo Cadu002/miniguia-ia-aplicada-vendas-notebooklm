@@ -101,6 +101,10 @@ Foi gerado um material estruturado contendo resumo, glossário, recomendações 
 - Solicitar um formato específico (como tabelas e listas) torna as informações mais organizadas.
 - Refinar os prompts permite obter respostas mais completas e úteis para estudo.
 
+### Dificuldades encontradas
+
+Durante os testes foi necessário refinar os prompts para obter respostas mais organizadas. A principal melhoria ocorreu ao definir uma persona ("especialista em IA aplicada a vendas") e especificar o formato desejado da resposta, como tabelas e listas.
+
 # Miniguia de Estudos
 
 ## Resumo
@@ -148,7 +152,7 @@ Voice Commerce: Uso de tecnologias de reconhecimento de voz para realizar buscas
 ## Erros comuns
 - **Automatizar sem Estratégia:** Ativar ferramentas de automação sem ter processos comerciais claros definidos previamente
 
-**Tratar a IA como "Atalho Milagroso":** Acreditar que a tecnologia substituirá a falta de um bom processo de vendas ou de treinamento da equipe
+- **Tratar a IA como "Atalho Milagroso":** Acreditar que a tecnologia substituirá a falta de um bom processo de vendas ou de treinamento da equipe
 
 - **Tentar Vender para Todo Mundo:** Ignorar a capacidade da IA de qualificar leads, resultando em perda de tempo com clientes "frios" ou sem perfil
 
@@ -186,11 +190,17 @@ Compare os principais conceitos apresentados nas fontes em formato de tabela.
 ```
 
 ### Revisão
+
 ```text
-:contentReference[oaicite:0]{index=0}.
+Crie 10 perguntas de revisão com respostas sobre este conteúdo.
 ```
 
 ### Plano de estudos
+
 ```text
-:contentReference[oaicite:1]{index=1}.
+Monte um plano de estudos de 7 dias com base nas informações deste notebook.
 ```
+
+## Conclusão
+
+O uso do NotebookLM demonstrou como ferramentas de Inteligência Artificial podem apoiar o processo de aprendizagem por meio da organização de fontes, geração de resumos, criação de glossários e elaboração de materiais de revisão. Além disso, a prática de engenharia de prompts evidenciou a importância de instruções claras para obter respostas mais completas e relevantes.
